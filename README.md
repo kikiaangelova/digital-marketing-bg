@@ -6,6 +6,12 @@
 **Език:** български
 **Година на съдържанието:** 2026
 
+## Ново за 2027: Marketing AI Lab
+
+[16 практически туториъла за маркетинг и дигитален маркетинг с AI](https://github.com/kikiaangelova/marketing-ai-resources/blob/main/tutorials-2027/README.md) и [актуализиран каталог с AI инструменти](https://github.com/kikiaangelova/marketing-ai-resources/blob/main/tutorials-2027/AI-TOOLS-2027.md).
+
+[Social Media AI Lab 2027 — 9 практически туториъла](https://github.com/kikiaangelova/marketing-ai-resources/blob/main/tutorials-2027/social-media/README.md) за Instagram, TikTok, Facebook, LinkedIn, YouTube, рекламно съдържание и аналитика. Казуси, стъпки, промптове и учебни данни; допълнение към оригиналните 17 модула.
+
 ## Защо този курс
 
 Повечето учебници по дигитален маркетинг са писани за британски или американски компании, с примери в паунди и долари. Моите ученици работят по реални проекти с български клиенти, затова тук примерите са от нашия пазар: бюджети в евро, Еконт и Спиди, eMAG и OLX, магазини в Instagram, малки фирми, които се борят за внимание срещу големите вериги.
